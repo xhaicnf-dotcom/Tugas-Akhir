@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Fire - Battle Royale</title>
+    <link rel="stylesheet" href="1.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">FREE FIRE</div>
+        <ul class="nav-links">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#news">Berita</a></li>
+            <li><a href="#characters">Karakter</a></li>
+        </ul>
+        <button class="btn-primary">UNDUH SEKARANG</button>
+    </nav>
+
+    <header id="home" class="hero" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(17,17,17,1)), url('ff1.jpg') center/cover no-repeat;">
+        <div class="hero-content">
+            <h1>SURVIVE IN STYLE</h1>
+            <p>Game Battle Royale 10 menit terbaik di perangkat mobile.</p>
+            <div class="download-buttons">
+                <button class="btn-download">Google Play</button>
+                <button class="btn-download">App Store</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="news" class="section">
+        <h2 class="section-title">BERITA TERBARU</h2>
+        <div class="news-grid">
+            <div class="news-card">
+                <img src="Senjatabaru.jpg" alt="Berita 1" class="news-img-tag">
+                <div class="news-info">
+                    <span class="tag">UPDATE</span>
+                    <h3>Patch Note Terbaru: Map & Senjata Baru</h3>
+                    <p>Jelajahi area baru dan rasakan keseimbangan senjata di musim ini.</p>
+                </div>
+            </div>
+            <div class="news-card">
+                <img src="ffwc2.jpeg" alt="Berita 2" class="news-img-tag">
+                <div class="news-info">
+                    <span class="tag">ESPORTS</span>
+                    <h3>Turnamen Nasional Segera Dimulai</h3>
+                    <p>Dukung tim favoritmu untuk melaju ke kejuaraan dunia.</p>
+                </div>
+            </div>
+            <div class="news-card">
+                <img src="event.jpg" alt="Berita 3" class="news-img-tag">
+                <div class="news-info">
+                    <span class="tag">EVENT</span>
+                    <h3>Login Harian & Dapatkan Bundle Gratis</h3>
+                    <p>Selesaikan misi harian selama akhir pekan ini.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="characters" class="section dark-bg">
+        <h2 class="section-title">KARAKTER</h2>
+        <div class="char-container">
+            <div class="char-image-box">
+                <img id="char-img" src="kelly.png" alt="Karakter Free Fire" class="char-fade">
+            </div>
+
+            <div class="char-detail">
+                <h3 id="char-name">KELLY</h3>
+                <p id="char-role">Sprinter / Pelari Cepat</p>
+                <p id="char-desc">Meningkatkan kecepatan berlari secara permanen untuk mengejar atau menghindar dari zona.</p>
+            </div>
+            
+            <div class="char-selector">
+                <button class="char-btn active" onclick="changeChar('KELLY', 'Sprinter / Pelari Cepat', 'Meningkatkan kecepatan berlari secara permanen untuk mengejar atau menghindar dari zona.', 'kelly.png')">Kelly</button>
+                <button class="char-btn" onclick="changeChar('ALOK', 'DJ / Support', 'Menciptakan aura yang meningkatkan kecepatan gerak dan memulihkan HP rekan satu tim.', 'alok.png')">Alok</button>
+                <button class="char-btn" onclick="changeChar('HAYATO', 'Samurai / Rusher', 'Semakin rendah HP pengguna, semakin tinggi penetrasi armor yang dihasilkan.', 'hayato.png')">Hayato</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; Hok Gie Putra Sukianto.</p>
+    </footer>
+
+    <script src="1.js"></script>
+</body>
+</html>
